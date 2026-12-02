@@ -1,0 +1,139 @@
+<!-- 주석 comment -->
+<!-- 태그 
+    <태그명></태그명>  다중태그
+    <태그명/>  # 단일태그 -->
+
+<!doctype html>
+<html lang="ko">
+  <!--<head> 메타정보와 타이틀-->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>나의 블로그</title>
+  </head>
+  <!-- 실제로 콘텐츠를 표현하는 영역-->
+  <body>
+    <h1>나의 블로그 제목</h1>
+    <!-- <p><img src="https://주소URL/사진"/></p> -->
+    <p><img src="/image/랏코.png" alt="랏코" width="100"/></p>
+    <!-- <p><video src = "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4" width="600" autoplay muted loop></video></p>
+    <p> -->
+
+      <!-- I , i , A 1,2,3-->
+      <ol type= "I"> 
+      <li>Git & Github</li>
+      <li>python</li>
+      <li>docker</li>
+      </ol>
+      <ul> <!--인라인 a는 링크--, target, 셀프 자기자신,페어런트>html안에 html top, blank 새로운 탭 -->
+        <li><a href="https://ko.wikipedia.org/" target="_blank">Database</a></li>
+        <li></li>
+      </ul>
+    </p>
+  
+    <p>
+
+      <hr>
+      <p>
+        <h2>회원가입</h2>
+        <!-- form / action 어디로 보낼거냐 
+
+         예시)'https://172.12.0/api/login -> 이 주소로 데이터를 전송하겠다', 
+         백엔드가 없으니 # 붙임, method -어떤 방식으로 보낼거냐 post(내부적으로 담아서 전달 안전한 방식,url 다 설정되지 않음), get(보안 취약, 폼 입력이 url 바로 노출(주로 데이터 가져올때)) -->
+         <!--
+         GET Method
+         user_id = "zack"
+         grede ="VIP"
+         https://URL/api/login?user_id=zack&grade=VIP -> 이렇게 다 노출됨,
+         
+         POST
+         https://URL/api/login -> url 식별 불가 내부적으로 걸러서 나옴.
+
+         -->
+        <form action="#" method="get">
+          <p> <!-- input 사용자 입력창, 받을거니 text-->
+            <!--label for로 달기, id 값을 찾아간다?, 앞에 이름[박스] 이런식으로 라벨이 생김 
+            placehoder -> 흐릿하게 설명 나오는거
+            required -> 안 입력하면 안되게?
+            -->
+            <label for="userNameId">이름</label>
+            <input type="text" id="userNameId" name= "userNameId" placeholder="이름을 입력하세요(최대 20자리)" required>
+          </p>
+          <p>
+            <label for="passwordId">비밀번호</label>
+            <!-- 동그라미로 보호되서 표시 플레인텍스트 표시 안된다
+             평문? -->
+            <input type="password" id = 'passwordId' name="pwd" required>
+          </p>
+
+
+          <!-- 라디오 버튼 -->
+          <p>
+            <!--- 라디오는(radio) 사용자가 입력x, 미리 정해줘야 함-->
+            <label for ="male">남성</label>
+            <input type="radio" id= "male" name="gender" value="M">
+            <label for ="female">여성</label>
+            <input type="radio" id= "female" name="gender" value="F">
+          </p>
+          <!-- 체크박스-->
+           <p> <!-- 스판 피태크 밑에 특정 기능 쓰고 싶을떄? 쓰는거
+            id는 유일해야 함, 나중에 찾아갈때도 id 활용 가능-->
+            <span>관심 기술 스택(중복가능)</span>
+            <label for "tech1">Database</label>
+            <input type="checkbox" id="tech1" value="database">
+            <label for "tech2">python</label>
+            <input type="checkbox" id="tech2" value="python">
+            <label for "tech2">Next.js</label>
+            <input type="checkbox" id="tech3" value="Next.js">
+            
+           </p>
+
+           <!-- 드롭박스 ㅁ~~ 중 선택
+            select , option(목록추가)-->
+            <p>
+              <label for ="emailDomain">이메일선택: </label>
+              <select id ="emailDomain" name="emailDomain">
+                <option value="naver.com">naver.com</option>
+                <option value="gmail.com">gmail.com</option>
+              </select>
+
+            </p>
+
+            <p>
+              <label for = 'intro'>자기소개</label>
+              <textarea id ="intro" name="intro" rows="5" cols="30" placeholder="자기소개 입력해주세요."></textarea>
+            </p>
+
+            <p> <!-- 타입체크로 이메일 형식 맞는 지 확인 가능-->
+              <input type = "email" id = "email" name="email">
+              <input type = "number" id = "age" name = "age">
+            </p>
+
+            <p> 
+              <input type="date" name="joinDate">
+            </p>
+            
+          <!-- 버튼 누르면 박스에 있는걸 서버로 보낸다-->
+            <p>
+              <button type="submit">가입</button>
+            </p>
+
+          </form>
+      </p>
+      <!-- 테이블 
+       tr, td 설명-->
+       <table border="1">
+        <tr>
+          <th>이름</th>
+          <th>점수</th>
+        </tr>
+        <tr>
+          <td>홍길동</td>
+          <td>70</td>
+
+        </tr>
+
+       </table>
+    </p>
+  </body>
+</html>

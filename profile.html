@@ -1,0 +1,75 @@
+<!-- 시멘틱 태그
+ -- 검색엔진에 최적화
+ - 웹 접근성
+ - 소스 코드의 가독성
+ -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박채연 | 프로필</title>
+    <link rel="stylesheet" href="css/style.css">
+ </head>
+ <body>
+    <!-- 페이지의 머릿말-->
+    <header>
+        <!-- 메뉴 링크-->
+
+        <!-- 네이게이션 약자 nav-->
+        <nav>
+            <p><h2>Portplio</h2></p>
+            <ul>
+                <li><a href="#about">소개</a></li>
+                <li><a href="#works">작업물</a></li>
+                <li><a href="contact">연락처</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--main 실제 콘텐츠-->
+     <main>
+        <section id = "about">
+            <div class="profile-body">
+            <h2>안녕하세요. <mark>박채연</mark>입니다.</h2>
+            <p>뭘 할지 모르는 사람입니다.</p>
+            </div>
+
+        </section>
+        
+        <section id ="works">
+            <h2>참여 프로젝트</h2>
+            <!--article 단독으로 띄어내도 볼수있음-->
+            <article> <!-- p대신 ol u 가능-->
+                <p>공연장 관리 시스템</p>
+                <p>선물옵션 모니터링</p>
+                <p>물류관리 시스템</p>
+            </article>
+
+            <div class="card-list">
+                <article class="work-card"><h3>할 일 목록</h3></article>
+                <article class="work-card"><h3>TIL 사이트 제작</h3></article>
+                <article class="work-card"><h3>포트폴리오 완성</h3></article>
+                <article class="work-card"><h3>스터디 신청 폼</h3></article>
+            </div>
+        </section>
+        <section id = "contact">
+            <h2>연락처</h2>
+            <address><a href="mailto:chye0215@gmail.com">chye0215@gmail.com</a></address>
+            <p>
+                <button type="submit" class="btn">글 남기기</button>
+            </p>
+        </section>
+     </main>
+
+    <!-- footer: 웹 페이지나 특정 섹션의 맨 아래 꼬리말 영역 (저작권, 작성자, 연락처, 사이트맵 등 배치) -->
+    <footer>
+        <!-- p: 문단 구분 -->
+        <p>
+            <!-- small: 저작권(Copyright), 면책 조항, 법적 고지 등 부가적인 작은 텍스트를 나타낼 때 사용하는 시맨틱 태그 -->
+            <small>&copy; Copyright 2026 ParkChaeYeon</small>
+        </p>
+    </footer>
+
+ </body>
+ </html>
